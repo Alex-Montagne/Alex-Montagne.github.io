@@ -5,9 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
-    <meta name="description" content="Portfolio de Leny Guillard, développeur full stack passionné par la création d'applications web modernes">
+    <meta name="description" content="Portfolio d'Alex Montagne, développeur full stack passionné par la création d'applications web modernes">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="icon.png" rel="icon">
     <script>
         tailwind.config = {
@@ -34,8 +34,8 @@
     <header class="bg-white/80 backdrop-blur-sm shadow-sm sticky top-0 z-50">
         <nav class="container mx-auto px-6 py-4">
             <div class="flex justify-between items-center">
-                <div class="text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-                    Lény Guillard
+                <div class="text-3xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
+                    Alex Montagne
                 </div>
                 <div class="hidden md:flex space-x-8">
                     <a href="#accueil" class="text-dark hover:text-primary transition-colors duration-300 font-medium">Accueil</a>
@@ -54,8 +54,8 @@
 
     <!-- Hero Section -->
     <section id="accueil" class="py-20">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col md:flex-row items-center justify-between">
+        <div class="container mx-auto px-16">
+            <div class="flex flex-col items-center justify-between">
                 <div class="md:w-1/2 mb-10 md:mb-0">
                     <h1 class="text-5xl md:text-6xl font-bold text-dark mb-6">
                         Développeur
@@ -74,23 +74,6 @@
                         </a>
                     </div>
                 </div>
-                <div class="md:w-1/2 flex justify-center">
-                    <div class="relative">
-                        <div class="w-80 h-80 bg-gradient-to-br from-primary to-secondary rounded-full flex items-center justify-center shadow-2xl">
-                            <div class="w-72 h-72 bg-white rounded-full flex items-center justify-center">
-                                <img 
-                                    src="https://picsum.photos/280?random=1" 
-                                    alt="Photo de Leny Guillard" 
-                                    class="w-64 h-64 rounded-full object-cover border-4 border-white shadow-lg"
-                                    loading="lazy"
-                                />
-                            </div>
-                        </div>
-                        <div class="absolute -bottom-4 -right-4 bg-accent text-white px-4 py-2 rounded-full shadow-lg">
-                            <span class="font-semibold">Disponible</span>
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
     </section>
@@ -100,15 +83,15 @@
         <div class="container mx-auto px-6">
             <h2 class="text-4xl font-bold text-center text-dark mb-4">Mes Projets</h2>
             <p class="text-xl text-gray-600 text-center mb-12 max-w-2xl mx-auto">
-                Découvrez une sélection de mes réalisations les plus significatives
+                Découvrez mes projets les plus conséquents, réalisés avec passion et expertise dans diverses technologies.
             </p>
             
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 <!-- Project 1 -->
                 <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
-                    <div class="h-48 bg-gradient-to-br from-primary to-secondary relative">
+                    <div class="h-48 bg-gradient-to-br from-secondary to-accent relative">
                         <img 
-                            src="https://picsum.photos/400/300?random=2" 
+                            src="https://thumbs.dreamstime.com/b/rating-scale-form-mood-emoticons-feedback-rating-vector-illustration-eps-rating-scale-form-mood-emoticons-165291995.jpg" 
                             alt="Application E-commerce" 
                             class="w-full h-full object-cover mix-blend-overlay opacity-90"
                             loading="lazy"
@@ -117,7 +100,7 @@
                     <div class="p-6">
                         <h3 class="text-xl font-bold text-dark mb-2">Code Emoji Humeur</h3>
                         <p class="text-gray-600 mb-4">
-                            Application complète qui affiche l'humeur des salariés, leurs passe-temps, leurs langages de programmation favori et un commentaire (facultatif). 
+                            Application complète qui affiche l'humeur des salariés, leurs passe-temps, et leurs langages de programmation préférés. 
                         </p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-sm font-medium">HTML</span>
@@ -125,7 +108,7 @@
                             <span class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm font-medium">Javascript</span>
                             <span class="bg-green-100 text-green-600 px-3 py-1 rounded-full text-sm font-medium">Supabase</span>
                         </div>
-                        <a href="https://dark-leny.github.io/TP_emoji/" class="text-primary font-semibold hover:text-secondary transition-colors">
+                        <a href="https://github.com/Alex-Montagne/emoji-code-mood" class="text-primary font-semibold hover:text-secondary transition-colors">
                             Voir le projet →
                         </a>
                     </div>
@@ -135,24 +118,24 @@
                 <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
                     <div class="h-48 bg-gradient-to-br from-secondary to-accent relative">
                         <img 
-                            src="https://picsum.photos/400/300?random=3" 
+                            src="https://www.professionalcv.ie/blog/wp-content/uploads/2024/01/ats-friendly-cv.jpg" 
                             alt="Application de Gestion" 
                             class="w-full h-full object-cover mix-blend-overlay opacity-90"
                             loading="lazy"
                         />
                     </div>
                     <div class="p-6">
-                        <h3 class="text-xl font-bold text-dark mb-2">Sites IA génératives</h3>
+                        <h3 class="text-xl font-bold text-dark mb-2">Standardisation de CV</h3>
                         <p class="text-gray-600 mb-4">
-                            Applications complètes qui ont été fait par différentes Intelligences Artificielles pour comparer leurs efficacité.
+                            Application utilisant une API d'Intelligence Artificielle permettant aux recruteurs de standardiser les CVs reçus.
                         </p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-sm font-medium">HTML</span>
-                            <!-- <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-medium">Vue.js</span>
-                            <span class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm font-medium">Express</span>
-                            <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-medium">PostgreSQL</span> -->
+                            <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-medium">CSS</span>
+                            <span class="bg-purple-100 text-purple-600 px-3 py-1 rounded-full text-sm font-medium">React.js</span>
+                            <span class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm font-medium">Python</span>
                         </div>
-                        <a href="https://github.com/orgs/SItes-IA-generative/repositories" class="text-primary font-semibold hover:text-secondary transition-colors">
+                        <a href="https://github.com/Alex-Montagne/Standardisation-de-CV" class="text-primary font-semibold hover:text-secondary transition-colors">
                             Voir le projet →
                         </a>
                     </div>
@@ -162,54 +145,99 @@
                 <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
                     <div class="h-48 bg-gradient-to-br from-secondary to-accent relative">
                         <img 
-                            src="https://picsum.photos/400/300?random=4" 
+                            src="https://brands.home-assistant.io/_/openweathermap//logo.png" 
                             alt="Application de Gestion" 
                             class="w-full h-full object-cover mix-blend-overlay opacity-90"
                             loading="lazy"
                         />
                     </div>
                     <div class="p-6">
-                        <h3 class="text-xl font-bold text-dark mb-2">Accessibilité Web</h3>
+                        <h3 class="text-xl font-bold text-dark mb-2">Agent météo Mistral</h3>
                         <p class="text-gray-600 mb-4">
-                            <!-- Applications complètes qui ont été fait par différentes Intelligences Artificielles pour comparer leurs efficacité. -->
+                            Agent conversationnel intelligent qui fournit des informations météorologiques en utilisant Mistral AI et l'API OpenWeatherMap, conforme aux recommandations CNIL.
                         </p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-sm font-medium">HTML</span>
-                            <!-- <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-medium">Vue.js</span>
-                            <span class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm font-medium">Express</span>
-                            <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-medium">PostgreSQL</span> -->
+                            <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-medium">CSS</span>
+                            <span class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm font-medium">Python</span>
                         </div>
-                        <a href="https://github.com/BTS2-SIO-SLAM-LSW/atelier-accessibilit-web-rgaa-4-1-2-Dark-Leny" class="text-primary font-semibold hover:text-secondary transition-colors">
+                        <a href="https://github.com/Alex-Montagne/TP_Meteo_Mistral" class="text-primary font-semibold hover:text-secondary transition-colors">
                             Voir le projet →
                         </a>
                     </div>
                 </div>
 
                <!-- Project 4 -->
-                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 mx-auto md:col-span-2 md:max-w-xl lg:col-start-2 lg:col-span-1 justify-self-center">
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
                     <div class="h-48 bg-gradient-to-br from-accent to-primary relative">
                         <img 
-                            src="https://picsum.photos/400/300?random=5" 
+                            src="https://st2.depositphotos.com/1064545/5272/i/450/depositphotos_52722631-stock-photo-3d-white-people-new-technologies.jpg" 
                             alt="Application Mobile" 
                             class="w-full h-full object-cover mix-blend-overlay opacity-90"
                             loading="lazy"
                         />
                     </div>
                     <div class="p-6">
-                        <h3 class="text-xl font-bold text-dark mb-2">Laravel</h3>
+                        <h3 class="text-xl font-bold text-dark mb-2">Bibliotech Laravel</h3>
                         <p class="text-gray-600 mb-4">
-                            Application complète avec fonctionnalités complexes (fonctionnement en local).
+                            Bibliotech est une application de gestion de bibliothèque développée avec le framework Laravel.
                         </p>
                         <div class="flex flex-wrap gap-2 mb-4">
                             <span class="bg-purple-100 text-primary px-3 py-1 rounded-full text-sm font-medium">PHP</span>
-                            <!-- <span class="bg-indigo-100 text-indigo-600 px-3 py-1 rounded-full text-sm font-medium">React Native</span>
-                            <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-sm font-medium">Firebase</span> -->
                             <span class="bg-pink-100 text-pink-600 px-3 py-1 rounded-full text-sm font-medium">SQLite</span>
                             <span class="bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-medium">Laravel</span>
                         </div>
-                        <a href="https://github.com/Dark-Leny/TP_Laravel_Seance_3" class="text-primary font-semibold hover:text-secondary transition-colors">
+                        <a href="https://github.com/Alex-Montagne/BibliotechLaravel" class="text-primary font-semibold hover:text-secondary transition-colors">
                             Voir le projet →
                         </a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-accent to-primary relative">
+                        <img 
+                            src="https://arize.com/wp-content/uploads/2025/12/eu-ai-act-1080x1080.png" 
+                            alt="Application Mobile" 
+                            class="w-full h-full object-cover mix-blend-overlay opacity-90"
+                            loading="lazy"
+                        />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark mb-2">RIA check and go</h3>
+                        <p class="text-gray-600 mb-4">
+                            Assistant automatisé d'évaluation de comformité à l'IA Act de la CNIL, permettant aux entreprises de vérifier rapidement si leurs projets d'IA respectent les réglementations en vigueur.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-sm font-medium">HTML</span>
+                            <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-medium">CSS</span>
+                            <span class="bg-yellow-100 text-yellow-600 px-3 py-1 rounded-full text-sm font-medium">Javascript</span>
+                            <span class="bg-pink-100 text-pink-600 px-3 py-1 rounded-full text-sm font-medium">SQLite</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="h-48 bg-gradient-to-br from-accent to-primary relative">
+                        <img 
+                            src="https://adhoc-consult.com/wp-content/uploads/2022/09/Talend.jpg" 
+                            alt="Application Mobile" 
+                            class="w-full h-full object-cover mix-blend-overlay opacity-90"
+                            loading="lazy"
+                        />
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-dark mb-2">SuiviLogTalend</h3>
+                        <p class="text-gray-600 mb-4">
+                            Application .NET permettant de récupérer certains types d'erreurs/de rejets au sein d'une base de données MySQL, consigner les informations dans un document Excel, et envoyer ces informations par mail, et ce, de manière automatisée
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-orange-100 text-orange-600 px-3 py-1 rounded-full text-sm font-medium">HTML</span>
+                            <span class="bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm font-medium">CSS</span>
+                            <span class="bg-lime-100 text-lime-600 px-3 py-1 rounded-full text-sm font-medium">TypeScript</span>
+                            <span class="bg-purple-100 text-primary px-3 py-1 rounded-full text-sm font-medium">C#</span>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -222,7 +250,7 @@
         <div class="container mx-auto px-6">
             <h2 class="text-4xl font-bold text-center text-dark mb-4">Mes Compétences</h2>
             <p class="text-xl text-gray-600 text-center mb-12 max-w-2xl mx-auto">
-                Un ensemble de technologies modernes pour répondre à tous vos besoins digitaux
+                Les technologies et outils que je maîtrise pour la création d'applications.
             </p>
 
             <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
@@ -275,11 +303,35 @@
                 </div>
 
                 <!-- Skill 7 -->
-                <div class="bg-white rounded-xl p-6 text-center shadow-lg hover:shadow-xl transition-all duration-300 col-span-2 md:col-span-3 lg:col-start-3 lg:col-span-2 mx-auto w-full max-w-xs">
+                <div class="bg-white rounded-xl p-6 text-center shadow-lg hover:shadow-xl transition-all duration-300">
                     <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-4">
                         <i class="fab fa-laravel text-red-600 text-2xl"></i>
                     </div>
                     <h3 class="font-semibold text-dark">Laravel</h3>
+                </div>
+
+                <!-- Skill 8 -->
+                <div class="bg-white rounded-xl p-6 text-center shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-cuttlefish text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark">C#</h3>
+                </div>
+
+                <!-- Skill 9 -->
+                <div class="bg-white rounded-xl p-6 text-center shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="w-16 h-16 bg-blue-200 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-js text-blue-700 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark">TypeScript</h3>
+                </div>
+
+                <!-- Skill 10 -->
+                <div class="bg-white rounded-xl p-6 text-center shadow-lg hover:shadow-xl transition-all duration-300">
+                    <div class="w-16 h-16 bg-yellow-200 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fab fa-python text-yellow-700 text-2xl"></i>
+                    </div>
+                    <h3 class="font-semibold text-dark">Python</h3>
                 </div>
             </div>
         </div>
@@ -293,24 +345,6 @@
                 <p class="text-xl mb-12 opacity-90">
                     Vous avez un projet en tête ? N'hésitez pas à me contacter pour en discuter !
                 </p>
-                
-                <!-- <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-                    <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6">
-                        <i class="fas fa-envelope text-3xl mb-4"></i>
-                        <h3 class="text-xl font-semibold mb-2">Email</h3>
-                        <p class="opacity-90"></p>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6">
-                        <i class="fas fa-phone text-3xl mb-4"></i>
-                        <h3 class="text-xl font-semibold mb-2">Téléphone</h3>
-                        <p class="opacity-90"></p>
-                    </div>
-                    <div class="bg-white/10 backdrop-blur-sm rounded-xl p-6">
-                        <i class="fas fa-map-marker-alt text-3xl mb-4"></i>
-                        <h3 class="text-xl font-semibold mb-2">Localisation</h3>
-                        <p class="opacity-90"></p>
-                    </div>
-                </div> -->
 
                 <form class="max-w-2xl mx-auto bg-white/10 backdrop-blur-sm rounded-2xl p-8">
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
@@ -332,7 +366,7 @@
             <div class="flex flex-col md:flex-row justify-between items-center">
                 <div class="mb-6 md:mb-0">
                     <div class="text-2xl font-bold bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent mb-2">
-                        Lény Guillard
+                        Alex Montagne
                     </div>
                     <p class="text-gray-400">Développeur Full Stack Passionné</p>
                 </div>
@@ -349,7 +383,7 @@
                 </div>
             </div>
             <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
-                <p>&copy; 2025 Lény Guillard. Tous droits réservés.</p>
+                <p>&copy; 2026 Alex Montagne. Tous droits réservés.</p>
             </div>
         </div>
     </footer>
